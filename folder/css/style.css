@@ -1,69 +1,213 @@
-/* styles.css */
-
-/* Reset de marges i padding */
 body {
-    font-family: Arial, sans-serif;
-    margin: 0;
-    padding: 0;
+  background: linear-gradient(to bottom #ff0c86, #f181d1);
+  font-family: "Bentham", serif;
+  font-weight: 400;
+  margin-left: 3;
+ }
+h1 {
+    color: #f03687;
+    text-align: center;
+    font-family: "Old Standard TT", serif;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 45px;
+    -webkit-text-stroke-color: #fa0588;
+    -webkit-text-stroke-width: 2px;
+}
+.navbar {
+  padding: 5px;
+  position: sticky;
+  top: 100px;
+  top: 0;
+  overflow: hidden;
+  
 }
 
-/* Estils per a la navbar */
-nav {
-    background-color: #f8f9fa;
-    padding: 15px;
+video {
+  
+  margin: 0 auto;
+  max-width: 100%;
+ height: 400px;
+ width: 800px;
+ 
+}
+.video {
+  justify-content: center;
+ align-items: center;
+ text-align: center;
 }
 
-nav ul {
-    list-style-type: none;
-    margin: 0;
-    padding: 0;
-    display: flex;
-    justify-content: center;
+#bloc1, #bloc2, #bloc3, #bloc4 {
+  width: 70%;
+  background-color: #ff5aa4;
+  margin: 10px 10px;
+  padding: 10px 30px;
+  border-radius: 20px;
+
 }
 
-nav ul li {
-    margin: 0 20px;
+
+.navbar ul{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: nowrap;
+  padding: 0;
+  margin: 0;
+  width: 100%;
+  
+  
+  
+}
+.navbar li{
+  margin: 15px;
+  position: relative;
 }
 
-nav ul li a {
-    text-decoration: none;
-    color: #333;
-    font-weight: bold;
+h2{
+  color: #f03687;
+  font-weight:800;
+  font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  
+
 }
 
-nav ul li a:hover {
-    color: #007bff;
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #f03687;
 }
 
-/* Estils per al contenidor principal */
-.container {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 20px;
+ul li {
+  float: left;
+  padding-right: 75px;
+  padding-left: 55px;
+  font-size: 20px;
 }
 
-/* Estils per a les files i columnes */
-.row {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-around;
-    margin-bottom: 20px;
+ul li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
 }
 
-.col {
-    flex: 1;
-    min-width: 300px;
-    margin: 10px;
-    padding: 20px;
-    background-color: #f1f1f1;
-    border-radius: 8px;
+ul li a:hover {
+  background-color: #ff5aa4;
 }
 
-/* Estils per a títols i paràgrafs */
-h1, h2 {
-    color: #333;
+aside {
+  width: 19%;
+  float: right;
+  background-color: #ff5aa4;
+  padding: 10px;
+  border-radius: 10px;
+  margin-left: auto;
+  top: -600px;
+  right: 18px;
+  position: relative;
 }
 
-p {
-    color: #666;
+
+  ul li a:hover {
+  background-color: #ff5aa4;
+  
 }
+
+
+
+footer {
+  text-align: center;
+  padding: 2px;
+  background-color: #480724;
+  color: rgb(224, 206, 206);
+  border-radius: 20px;
+ margin: 50px auto 0 auto;
+ width: 70%;
+ clear: both;
+ margin: 30px auto;
+ position: sticky;
+}
+
+input[type="radio"].correcta:checked + label {
+  background-color: #d4edda; 
+  color: #155724;
+  font-weight: bold;
+  padding: 5px;
+  border-radius: 5px;
+  display: inline-block;
+}
+
+
+input[type="radio"]:not(.correcta):checked + label {
+  background-color: #f8d7da; 
+  color: #721c24;
+  font-weight: bold;
+  padding: 5px;
+  border-radius: 5px;
+  display: inline-block;
+}
+.PERSONATGES {
+  float: center;
+  overflow: hidden;
+   color: rgb(224, 206, 206);
+  font-weight:900;
+  font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman',
+
+}
+
+
+.dropdown .dropbtn {
+  font-size: 16px;  
+  border: none;
+  outline: none;
+  color:#ffffff;
+  padding: 14px 16px;
+  background-color: inherit;
+  font-family: inherit;
+  margin: 0;
+}
+.dropdown-content {
+  display: none;
+  position: bottom;
+  background-color: #ff5aa4;
+  min-width: 90px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  z-index: 1;
+}
+
+.dropdown-content a {
+  float: none;
+  color: rgb(255, 255, 255);
+  padding: 11px 16px;
+  text-decoration: none;
+  display: block;
+  text-align: left;
+}
+
+.dropdown-content a:hover {
+  background-color: #ddd;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+.contenedor{
+  image-orientation:from-image;
+  display: flex;
+  justify-content: left;
+  float: left;
+  margin-right:300px;
+  margin-top: 50px;
+}
+.contenedor1{
+position: bottom;
+min-width: 500px;
+display:flex;
+justify-content: right;
+}
+
